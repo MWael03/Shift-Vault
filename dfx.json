@@ -1,0 +1,19 @@
+{
+  "canisters": {
+    "btc_usdt_converter_frontend": {
+      "type": "assets",
+      "build": "bash -lc 'cd src/btc_usdt_converter_frontend && npm ci && npm run build'",
+      "source": ["src/btc_usdt_converter_frontend/dist"],
+      "frontend": {
+        "entrypoint": "src/btc_usdt_converter_frontend/dist/index.html"
+      }
+    }
+  },
+  "networks": {
+    "local": {
+      "bind": "127.0.0.1:4945",
+      "type": "ephemeral"
+    }
+  },
+  "version": 1
+}

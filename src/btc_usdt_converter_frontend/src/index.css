@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* No @apply — plain CSS */
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  /* Use Tailwind classes in markup instead of @apply */
+  background-color: rgb(2 6 23); /* slate-950 */
+  color: rgb(241 245 249);       /* slate-100 */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
